@@ -31,3 +31,4 @@ copyFileSync(inputFile, outputFile);
 console.log(`delivered ${posts.length} entered post(s) to ${outputFile}`);
 console.log('sunday edition: four hourly quote posts');
 console.log('round 11 starts, play codes rechecked before each post');
+console.log('post one entered, three more hourly quotes to follow');
